@@ -1,4 +1,3 @@
-
 def chatbot():
     print("===== BASIC CHATBOT =====")
     print("Bot: Hello! Welcome to my chatbot.")
